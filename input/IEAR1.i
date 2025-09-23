@@ -7,13 +7,14 @@ pressure = 1.7e5 #Pa
 #Nucleo
 Core_pot = 3.5e6
 
-
+# [Problem]
+#   restart_file_base = IEAR1_steady_out_cp
+  
+# []
 
 [GlobalParams]
   rdg_slope_reconstruction = full
-  initial_p = ${pressure}
-  initial_vel = ${V_in}
-  initial_T = ${T_in}
+
 
   fp = fp
 []
@@ -125,7 +126,6 @@ Core_pot = 3.5e6
     solid_properties = 'core clad'
     solid_properties_T_ref = '317.45 317.45'
 
-    initial_T = ${T_in}
   []
 
   [potencia]

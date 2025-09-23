@@ -164,5 +164,6 @@ Core_pot = 3.5e6
 [Outputs]
   exodus = true
   print_linear_residuals = true
+  checkpoint = true
 []
 
